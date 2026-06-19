@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "BfYnUPcurOY=",
+  "success": true,
+  "projectFilePath": "/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/NexaFlow.Core.csproj",
+  "expectedPackageFiles": [
+    "/Users/mohamed/.nuget/packages/fluentvalidation/11.4.0/fluentvalidation.11.4.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "NexaFlow.Core depends on FluentValidation (>= 11.3.1) but FluentValidation 11.3.1 was not found. FluentValidation 11.4.0 was resolved instead.",
+      "projectPath": "/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/NexaFlow.Core.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/NexaFlow.Core.csproj",
+      "libraryId": "FluentValidation",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

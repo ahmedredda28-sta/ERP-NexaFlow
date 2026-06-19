@@ -1,0 +1,13 @@
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/bin/Debug/net10.0/NexaFlow.Core.deps.json
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/bin/Debug/net10.0/NexaFlow.Core.dll
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/bin/Debug/net10.0/NexaFlow.Core.pdb
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/obj/Debug/net10.0/NexaFlow.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/obj/Debug/net10.0/NexaFlow.Core.AssemblyInfoInputs.cache
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/obj/Debug/net10.0/NexaFlow.Core.AssemblyInfo.cs
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/obj/Debug/net10.0/NexaFlow.Core.csproj.CoreCompileInputs.cache
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/obj/Debug/net10.0/NexaFlow.Core.sourcelink.json
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/obj/Debug/net10.0/NexaFlow.Core.dll
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/obj/Debug/net10.0/refint/NexaFlow.Core.dll
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/obj/Debug/net10.0/NexaFlow.Core.pdb
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/obj/Debug/net10.0/ref/NexaFlow.Core.dll
+/Users/mohamed/Desktop/ERP/ERP-NexaFlow/NexaFlow.Core/obj/Debug/net10.0/NexaFlow.Core.csproj.AssemblyReference.cache
