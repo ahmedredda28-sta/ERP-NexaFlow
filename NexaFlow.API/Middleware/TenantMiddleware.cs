@@ -9,17 +9,17 @@ namespace NexaFlow.API.Middleware
     public class TenantMiddleware
     {
         private readonly RequestDelegate _next;
-        private readonly ICurrentTenantService _tenantService;
 
-        public TenantMiddleware(RequestDelegate next, ICurrentTenantService tenantService)
+        public TenantMiddleware(RequestDelegate next)
         {
             _next = next;
-            _tenantService = tenantService;
         }
 
         public async Task InvokeAsync(HttpContext context)
         {
-            if (context.User.Identity?.IsAuthenticated == true)
+            var tenantService = context.RequestServices.GetService<ICurrentTenantService>();
+
+            if (tenantService is not null && context.User.Identity?.IsAuthenticated == true)
             {
                 var tenantIdClaim = context.User.FindFirst("TenantId")?.Value;
                 var userIdClaim = context.User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
@@ -28,7 +28,7 @@ namespace NexaFlow.API.Middleware
 
                 if (Guid.TryParse(tenantIdClaim, out var tenantId) && Guid.TryParse(userIdClaim, out var userId))
                 {
-                    _tenantService.SetTenant(tenantId, userId, roleClaim ?? string.Empty, tenantNameClaim);
+                    tenantService.SetTenant(tenantId, userId, roleClaim ?? string.Empty, tenantNameClaim);
                 }
             }
 

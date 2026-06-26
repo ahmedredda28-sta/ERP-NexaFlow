@@ -24,6 +24,7 @@
   <ItemGroup>
     <ProjectReference Include="..\NexaFlow.Core\NexaFlow.Core.csproj" />
     <ProjectReference Include="..\NexaFlow.Infrastructure\NexaFlow.Infrastructure.csproj" />
+    <ProjectReference Include="..\NexaFlow.API\NexaFlow.API.csproj" />
   </ItemGroup>
 
 </Project>
