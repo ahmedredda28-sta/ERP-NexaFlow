@@ -17,6 +17,8 @@ namespace NexaFlow.Infrastructure.Repositories
             LeaveRequests = new GenericRepository<LeaveRequest>(_context);
             Products = new GenericRepository<Product>(_context);
             StockMovements = new GenericRepository<StockMovement>(_context);
+            WorkflowRules = new GenericRepository<WorkflowRule>(_context);
+            WorkflowLogs = new GenericRepository<WorkflowLog>(_context);
         }
 
         public IRepository<Tenant> Tenants { get; }
@@ -25,6 +27,8 @@ namespace NexaFlow.Infrastructure.Repositories
         public IRepository<LeaveRequest> LeaveRequests { get; }
         public IRepository<Product> Products { get; }
         public IRepository<StockMovement> StockMovements { get; }
+        public IRepository<WorkflowRule> WorkflowRules { get; }
+        public IRepository<WorkflowLog> WorkflowLogs { get; }
 
         public Task<int> SaveChangesAsync()
         {

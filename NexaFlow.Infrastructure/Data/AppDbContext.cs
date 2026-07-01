@@ -23,6 +23,8 @@ namespace NexaFlow.Infrastructure.Data
         public DbSet<LeaveRequest> LeaveRequests => Set<LeaveRequest>();
         public DbSet<Product> Products => Set<Product>();
         public DbSet<StockMovement> StockMovements => Set<StockMovement>();
+        public DbSet<WorkflowRule> WorkflowRules => Set<WorkflowRule>();
+        public DbSet<WorkflowLog> WorkflowLogs => Set<WorkflowLog>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {

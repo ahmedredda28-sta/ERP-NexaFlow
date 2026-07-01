@@ -10,6 +10,8 @@ namespace NexaFlow.Core.Interfaces
         IRepository<LeaveRequest> LeaveRequests { get; }
         IRepository<Product> Products { get; }
         IRepository<StockMovement> StockMovements { get; }
+        IRepository<WorkflowRule> WorkflowRules { get; }
+        IRepository<WorkflowLog> WorkflowLogs { get; }
         Task<int> SaveChangesAsync();
     }
 }
