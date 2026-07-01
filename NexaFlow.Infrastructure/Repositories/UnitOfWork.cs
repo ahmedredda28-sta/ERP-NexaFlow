@@ -13,10 +13,18 @@ namespace NexaFlow.Infrastructure.Repositories
             _context = context;
             Tenants = new GenericRepository<Tenant>(_context);
             Users = new GenericRepository<User>(_context);
+            Attendance = new GenericRepository<AttendanceRecord>(_context);
+            LeaveRequests = new GenericRepository<LeaveRequest>(_context);
+            Products = new GenericRepository<Product>(_context);
+            StockMovements = new GenericRepository<StockMovement>(_context);
         }
 
         public IRepository<Tenant> Tenants { get; }
         public IRepository<User> Users { get; }
+        public IRepository<AttendanceRecord> Attendance { get; }
+        public IRepository<LeaveRequest> LeaveRequests { get; }
+        public IRepository<Product> Products { get; }
+        public IRepository<StockMovement> StockMovements { get; }
 
         public Task<int> SaveChangesAsync()
         {

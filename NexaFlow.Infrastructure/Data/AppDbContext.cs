@@ -19,6 +19,10 @@ namespace NexaFlow.Infrastructure.Data
 
         public DbSet<Tenant> Tenants => Set<Tenant>();
         public DbSet<User> Users => Set<User>();
+        public DbSet<AttendanceRecord> AttendanceRecords => Set<AttendanceRecord>();
+        public DbSet<LeaveRequest> LeaveRequests => Set<LeaveRequest>();
+        public DbSet<Product> Products => Set<Product>();
+        public DbSet<StockMovement> StockMovements => Set<StockMovement>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
@@ -45,6 +49,11 @@ namespace NexaFlow.Infrastructure.Data
                     .WithMany()
                     .HasForeignKey(x => x.TenantId)
                     .OnDelete(DeleteBehavior.Cascade);
+            });
+
+            builder.Entity<Product>(entity =>
+            {
+                entity.Property(x => x.UnitPrice).HasPrecision(18, 2);
             });
 
             ApplyGlobalQueryFilters(builder);

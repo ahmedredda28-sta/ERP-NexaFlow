@@ -6,6 +6,10 @@ namespace NexaFlow.Core.Interfaces
     {
         IRepository<Tenant> Tenants { get; }
         IRepository<User> Users { get; }
+        IRepository<AttendanceRecord> Attendance { get; }
+        IRepository<LeaveRequest> LeaveRequests { get; }
+        IRepository<Product> Products { get; }
+        IRepository<StockMovement> StockMovements { get; }
         Task<int> SaveChangesAsync();
     }
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NexaFlow.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe7b0abcf944e20d2ab2dbbb548116ec6d403d90")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7250ce231b0eb53314dd686faecbd85e9eaac342")]
 [assembly: System.Reflection.AssemblyProductAttribute("NexaFlow.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NexaFlow.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
