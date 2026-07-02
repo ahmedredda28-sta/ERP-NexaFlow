@@ -63,6 +63,12 @@ builder.Services.AddSignalR();
 builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 builder.Services.AddScoped<ICurrentTenantService, CurrentTenantService>();
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<IWhatsAppService, WhatsAppService>();
+builder.Services.AddScoped<IEmailService, EmailService>();
+builder.Services.AddScoped<ISlackService, SlackService>();
+builder.Services.AddScoped<IGoogleSheetsService, GoogleSheetsService>();
+builder.Services.AddScoped<IChatbotService, OllamaService>();
+builder.Services.AddScoped<ChatContextBuilder>();
 builder.Services.AddScoped<ITriggerHandler, StockLowTriggerHandler>();
 builder.Services.AddScoped<ITriggerHandler, EmployeeAbsentTriggerHandler>();
 builder.Services.AddScoped<ITriggerHandler, ScheduledTriggerHandler>();
@@ -72,6 +78,9 @@ builder.Services.AddScoped<IActionHandler, SendSlackActionHandler>();
 builder.Services.AddScoped<IActionHandler, CreateActivityActionHandler>();
 builder.Services.AddScoped<IAutomationService, AutomationService>();
 builder.Services.AddScoped<AutomationJob>();
+builder.Services.AddHttpClient<IWhatsAppService, WhatsAppService>();
+builder.Services.AddHttpClient<ISlackService, SlackService>();
+builder.Services.AddHttpClient<IChatbotService, OllamaService>();
 
 builder.Services.AddAutoMapper(typeof(AuthMappingProfile).Assembly);
 
